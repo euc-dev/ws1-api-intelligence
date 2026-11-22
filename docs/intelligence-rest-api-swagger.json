@@ -1883,7 +1883,7 @@
           "Quickflows"
         ],
         "summary": "Search Quickflows (Automations search)",
-        "description": "Paginated search for automations. For Quickflow discovery, filter or search with category QUICKFLOWS. Supports free-text search_terms on name, description, created_by, source_object_id, categories, and evaluation_type; exact-match filtering on integration, target_entity, active, and source_object_type; and optional action_template_ids. Matching is always case-insensitive. Results include rule metadata and workflow actions.",
+        "description": "Paginated search for automations. For Quickflow discovery, filter or search with category QUICKFLOWS. Supports free-text search_terms on name, description, created_by, source_object_id, categories, and evaluation_type; exact-match filtering on integration, target_entity, active, source_object_type, and created_by; and optional action_template_ids. Matching is always case-insensitive. Results include rule metadata and workflow actions.",
         "operationId": "postAutomationsSearch",
         "requestBody": {
           "required": true,
@@ -3982,7 +3982,7 @@
           },
           "filter": {
             "type": "string",
-            "description": "Optional exact-match filter expression. Supported attributes include integration, target_entity, active, and source_object_type."
+            "description": "Optional exact-match filter expression. Supported attributes include integration, target_entity, active, source_object_type, and created_by. For created_by, filter values must be well-formed UUIDs; both EQUALS and IN are supported."
           },
           "action_template_ids": {
             "type": "array",
