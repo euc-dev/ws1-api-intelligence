@@ -17,7 +17,7 @@ A limitation of V1 APIs was they didn't support joining multiple entities. V2 AP
 
 | Resource | Link |
 | --- | --- |
-| API Documentation for Omnissa Intelligence V2 (PDF) | [Download PDF](https://developer.omnissa.com/omnissa-intelligence-apis/guides/DHUB-APIDocumentationforOmnissaIntelligence-V2-130326-183145.pdf){ .md-button } |
+| API Documentation for Omnissa Intelligence V2 (PDF) | [Download PDF](https://developer.omnissa.com/omnissa-intelligence-apis/guides/DHUB-APIDocumentationforOmnissaIntelligence-V2-181226-035648.pdf){ .md-button } |
 | Authentication | [Authentication](Authentication.md) |
 | REST APIs (OpenAPI / Swagger UI) | [REST APIs](REST-APIs.md) |
 | API sample responses | [Sample responses](API-sample-responses.md) |

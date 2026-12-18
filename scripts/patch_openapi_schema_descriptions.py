@@ -521,38 +521,6 @@ def main() -> None:
     _set_description(rsw["total_count"], "Total reports matching the query.")
     _set_description(rsw["results"], "Array of report detail objects.")
 
-    _set_description(schemas["ReportRecipientsBody"], (
-        "Set Report recipients API — specify recipients for a report."
-    ))
-    _set_description(schemas["ReportRecipientsBody"]["properties"]["recipients"], (
-        "Recipients who should receive report output (email objects)."
-    ))
-
-    _set_description(schemas["ReportRecipientsWrapper"], (
-        "Get Report recipients API response listing recipients for a report."
-    ))
-    rrw = schemas["ReportRecipientsWrapper"]["properties"]["data"]["properties"]
-    _set_description(rrw["report_id"], "Report identifier.")
-    _set_description(rrw["recipients"], "Recipients associated with the report.")
-    rrw_rec_items = rrw["recipients"].setdefault(
-        "items",
-        {"type": "object", "additionalProperties": True},
-    )
-    rrw_rec_items.setdefault("properties", {})
-    ep = rrw_rec_items["properties"]
-    ep.setdefault(
-        "email",
-        {"type": "string", "description": "Recipient email address."},
-    )
-    ep.setdefault(
-        "created_at",
-        {"type": "string", "description": "Created timestamp."},
-    )
-    ep.setdefault(
-        "created_by",
-        {"type": "string", "description": "Created by user identifier."},
-    )
-
     _set_description(spec["components"]["responses"]["NotFound"], (
         "The resource you attempted to access does not exist."
     ))
