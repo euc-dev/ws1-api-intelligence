@@ -652,29 +652,3 @@ HTTP **200 OK** with `Content-Type: application/octet-stream` and the report byt
   }
 }
 ```
-
-### Set report recipients — sample response (`POST /v2/reports/{id}/recipients`)
-
-```json
-{
-  "data": {
-    "report_id": "5f2c2fa1-e9ec-4c55-9649-b3fbabf4d116",
-    "recipients": [
-      {
-        "created_at": "2022-06-03T18:10:51.752Z",
-        "created_by": "f65716f4-0d44-4c50-8cca-05d1306fbf77",
-        "email": "margaret.thatcher@omnissa.com"
-      },
-      {
-        "created_at": "2022-06-03T18:10:51.752Z",
-        "created_by": "f65716f4-0d44-4c50-8cca-05d1306fbf77",
-        "email": "paul.revere@omnissa.com"
-      }
-    ]
-  }
-}
-```
-
-### Get report recipients — sample response (`GET /v2/reports/{id}/recipients`)
-
-Same JSON shape as **Set report recipients** above (the PDF illustrates `GET` returning the stored recipients list).
